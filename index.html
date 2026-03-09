@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIDEO DOWNLOADER</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="dotted-bg"></div>
+    
+    <div class="container">
+        <header class="header">
+            <h1 class="title">VIDEO DOWNLOADER</h1>
+            <div class="status-bar">
+                <span class="status-dot"></span>
+                <span class="status-text" id="status">[ READY ]</span>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="input-section">
+                <label class="input-label">:: ENTER VIDEO URL ::</label>
+                <div class="input-wrapper">
+                    <input 
+                        type="text" 
+                        id="urlInput" 
+                        placeholder="Paste YouTube, Instagram, TikTok, Twitter link..."
+                        autocomplete="off"
+                        spellcheck="false"
+                    >
+                    <div class="cursor-blink"></div>
+                </div>
+            </div>
+
+            <div class="video-info" id="videoInfo" style="display: none;">
+                <div class="thumbnail-container">
+                    <img src="" alt="Video Thumbnail" id="videoThumbnail" class="thumbnail">
+                    <div class="platform-badge" id="platformBadge"></div>
+                </div>
+                <div class="video-details">
+                    <h2 class="video-title" id="videoTitle"></h2>
+                    <div class="video-meta">
+                        <span class="duration" id="videoDuration"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quality-options" id="qualityOptions" style="display: none;">
+                <div class="quality-label">:: SELECT QUALITY ::</div>
+                <div class="quality-buttons">
+                    <button class="quality-btn" data-quality="1080">
+                        <span class="quality-text">1080P</span>
+                        <span class="quality-size" id="size1080"></span>
+                    </button>
+                    <button class="quality-btn" data-quality="720">
+                        <span class="quality-text">720P</span>
+                        <span class="quality-size" id="size720"></span>
+                    </button>
+                    <button class="quality-btn" data-quality="360">
+                        <span class="quality-text">360P</span>
+                        <span class="quality-size" id="size360"></span>
+                    </button>
+                    <button class="quality-btn" data-quality="audio">
+                        <span class="quality-text">AUDIO ONLY</span>
+                        <span class="quality-size" id="sizeAudio"></span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="loading-indicator" id="loadingIndicator" style="display: none;">
+                <div class="dot-loader">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <div class="loading-text" id="loadingText">PROCESSING</div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="supported-platforms">
+                <span>SUPPORTED:</span>
+                <span class="platform-tag">YOUTUBE</span>
+                <span class="platform-tag">INSTAGRAM</span>
+                <span class="platform-tag">TIKTOK</span>
+                <span class="platform-tag">TWITTER/X</span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
